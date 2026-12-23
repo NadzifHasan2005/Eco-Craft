@@ -7,6 +7,14 @@
 
   Inspirasi DIY, cerita ramah lingkungan, dan langkah sederhana untuk bumi yang lebih lestari.
 
+  **Nama Tim:** TELCO FOURTH  
+  **Institusi:** Telkom University  
+
+### Anggota Tim:
+1. **Muhammad Ramdhan Nadzif Hasan** (101012330004)
+2. **Muhammad Husnul Fikri** (101012330420)
+
+**Tema Lomba:** EcoDigital for Environment (12 – 18 November 2026)
   <br />
 
   ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
@@ -15,6 +23,13 @@
 </div>
 
 ---
+
+
+
+
+
+
+
 
 ## Tentang EcoCraft
 
